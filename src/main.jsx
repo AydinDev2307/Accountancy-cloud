@@ -7,6 +7,8 @@ import Discount from './components/main_/discount/DiscountSection.jsx';
 import SwitchSection from './components/main_/switchSection/SwitchSection.jsx';
 import PlansSection from './components/main_/plans/PlansSection.jsx';
 import CompaniesSection from './components/main_/companies/CompaniesSection.jsx';
+import TheHubSection from './components/main_/theHub/TheHubSection.jsx';
+import SimpleSection from './components/main_/simple/SimpleSection.jsx';
 import './styles/Main.css';
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -16,6 +18,8 @@ createRoot(document.getElementById('root')).render(
     <SwitchSection />
     <PlansSection />
     <CompaniesSection />
+    <TheHubSection />
+    <SimpleSection />
     <Footer />
   </StrictMode>
 );
